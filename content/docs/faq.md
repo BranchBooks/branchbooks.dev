@@ -8,6 +8,10 @@ weight: 9
 No. There is no BranchBooks server. Your books stay on your device, and on the git host you choose if you
 sync. The app's only other network request is the update check, on `branchbooks.dev` and GitLab.
 
+## Can I keep my books private from the git host?
+
+Yes: [encrypt the book](encryption.md). The host then stores only encrypted blocks, and each of your devices holds a key.
+
 ## Can I edit my books by hand?
 
 Yes. They are plain text. BranchBooks refuses to save over a file you've edited but not committed, so

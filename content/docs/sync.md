@@ -4,7 +4,8 @@ weight: 5
 ---
 
 A book can stay on one device, or sync with a git repository on a host you choose. The host's own access
-control decides who can read it. There is no BranchBooks server or account.
+control decides who can read it. There is no BranchBooks server or account. To keep the host from reading the book too,
+[encrypt it](encryption.md).
 
 ## Setting up
 
