@@ -11,10 +11,10 @@ no dates. Progress is on [GitLab](https://gitlab.com/branchbooks/branchbooks/-/m
 
 - **Windows interface.** Accounts grouped by type with their own icons and screens, installed in Program Files by
   default, books kept in a `BranchBooks` folder in your user folder, and a plan for every screen to come.
-- **Everyday banking.** Import CSV, OFX and QIF files, connect to banks through SimpleFIN, rules that clean up and
-  categorize payees, receipts and attachments, and a calendar of bills with reminders.
 - **Reports and planning.** The standard reports, custom and saved reports, printing and export, a tax summary, and
   planners for debt and savings goals.
+- **Everyday banking.** Import CSV, OFX and QIF files, connect to banks through SimpleFIN, rules that clean up and
+  categorize payees, receipts and attachments, and a calendar of bills with reminders.
 - **Prices and currencies.** Prices kept in the book, and accounts in other currencies on a budget.
 - **Investments and assets.** Securities, buys, sells and dividends, cost basis and gains, performance and allocation,
   and property with its value over time.
