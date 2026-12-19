@@ -20,15 +20,15 @@ supported.
 
 ## Does it connect to my bank?
 
-Not yet. Bank connections are planned.
+Not yet. Importing CSV, OFX and QIF files and connecting to banks through SimpleFIN are planned. See the [roadmap](roadmap.md).
 
 ## Does it handle more than one currency?
 
-A book budgets in one currency. Accounts in other currencies are kept off budget.
+A book budgets in one currency. Accounts in other currencies are kept off budget. Prices and other currencies on budget are planned.
 
 ## Is there a phone app?
 
-An Android app is planned.
+Not yet. An Android app is planned for after the Windows app is complete. See the [roadmap](roadmap.md).
 
 ## How do I contact the project?
 

@@ -60,3 +60,5 @@ toc: false
     subtitle="Nothing to sign up for. Sync over HTTPS to a git host you choose, whose access control decides who can read your books."
   >}}
 {{< /hextra/feature-grid >}}
+
+BranchBooks is growing into a complete personal finance app for Windows: bank imports, reports, investments and more. See the [roadmap](docs/roadmap/).

@@ -9,10 +9,10 @@ Download `BranchBooks-setup.exe` from the
 [latest release](https://gitlab.com/branchbooks/branchbooks/-/releases/permalink/latest) and run it. Setup first asks
 who BranchBooks is for:
 
-- **Only for me** (the default): no admin prompt. It installs into `%LOCALAPPDATA%\Programs\BranchBooks`, and only
-  your Windows user sees it.
-- **For all users**: Windows asks for an administrator. It installs into Program Files, and everyone on the computer
-  gets it in their Start menu. Each person still has their own books.
+- **For all users** (the default): Windows asks for an administrator. It installs into Program Files, and everyone on
+  the computer gets it in their Start menu. Each person still has their own books.
+- **Only for me**: for a computer where you have no administrator rights. There is no admin prompt. It installs into
+  `%LOCALAPPDATA%\Programs\BranchBooks`, and only your Windows user sees it.
 
 BranchBooks needs Windows 10 (version 1809) or later, 64-bit. It brings its own .NET, so there is nothing else to
 install.
@@ -38,20 +38,23 @@ chose, and it carries nothing about you or your books.
 
 ## Where your books are
 
-Books are kept in `%LOCALAPPDATA%\BranchBooks Data\books`, one git repository each; **Settings → Data and
-backups** opens the folder. That folder is your Windows user's own on this computer: a roaming profile never
-copies it to another computer, because two computers sharing one copy of a git repository can damage it. To use
-a book on more than one computer, give it a remote and sync.
+Books are kept in `BranchBooks` in your user folder (`C:\Users\you\BranchBooks`), one git repository each;
+**Settings → Data and backups** opens the folder. Back it up like any folder. It isn't under Documents on purpose:
+OneDrive and other sync services can damage a git repository when two copies write it. To use a book on more than
+one computer, give it a remote and sync. BranchBooks warns you if you choose a folder that a sync service or a
+network share manages.
 
-Books that an earlier version kept in `%APPDATA%\BranchBooks` move there the first time the app starts.
+Books that an earlier version kept in `%LOCALAPPDATA%\BranchBooks Data\books` or `%APPDATA%\BranchBooks` move to
+the books folder the first time the app starts.
 
 ## Uninstalling
 
 Uninstall from Windows' **Installed apps**. If BranchBooks was installed only for you, Setup then asks whether to
-delete your books and settings too. **No** keeps them, and is the default. Books you sync to a remote are still
-on the remote either way; books only on this computer are gone for good if you choose **Yes**. Uninstalling a
+delete your books and settings too. **No** keeps them, and is the default. A books folder you chose yourself is
+never deleted. Books you sync to a remote are still on the remote either way; books only on this computer are gone
+for good if you choose **Yes**. Uninstalling a
 copy installed for all users never deletes anyone's books.
 
 ## Android
 
-Planned, not yet available.
+Planned for after the Windows app is complete, not yet available.

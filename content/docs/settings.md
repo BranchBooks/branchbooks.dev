@@ -36,5 +36,10 @@ and the trademark policy.
 Where your books are kept, with a button to open the folder. Each book is a git repository, so back up
 the folder, or sync each book to a remote.
 
+**Choose another folder** keeps your books somewhere else, such as another drive. The books move the next time
+BranchBooks starts, because a book you have open can't move. **Use the default folder** goes back to
+`BranchBooks` in your user folder. BranchBooks refuses Program Files, and warns about a folder that OneDrive,
+Dropbox or another sync service manages, or a network share, because they can damage a git repository.
+
 It also shows where BranchBooks writes down a crash, if it ever closes unexpectedly. That file stays on
 your device and can include text from your books, so check it before sharing it in a bug report.

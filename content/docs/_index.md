@@ -11,7 +11,7 @@ your own device. Each book is a plain-text ledger in a git repository.
 
 ## What it runs on
 
-Windows, 64-bit. An Android app is planned.
+Windows, 64-bit. An Android app is planned for after the Windows app is complete.
 
 ## Your first book
 
@@ -34,3 +34,4 @@ Windows, 64-bit. An Android app is planned.
 - [Scenarios](scenarios.md) are what-if copies of your book, on git branches.
 - [Sync](sync.md) keeps a book the same across devices through a git host.
 - [The ledger format](ledger-format.md) shows what BranchBooks writes into your files.
+- [Roadmap](roadmap.md) lists what is planned next.
