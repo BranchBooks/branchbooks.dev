@@ -56,7 +56,7 @@ Cloudflare dashboard, not this repo:
 | --- | --- |
 | Build command | `hugo --minify` |
 | Output directory | `public` |
-| Env var | `HUGO_VERSION` = `0.169.0`, set in **both** the Production and Preview environments |
+| Env var | `HUGO_VERSION` = `0.172.4`, set in **both** the Production and Preview environments |
 
 CI (`.gitlab-ci.yml`) runs the same build on every merge request, with GitLab's secret detection, SAST and IaC
 scanning. GitHub has a read-only mirror of `main` (BranchBooks/branchbooks.dev), which GitLab pushes to.
