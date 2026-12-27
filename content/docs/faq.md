@@ -6,7 +6,7 @@ weight: 9
 ## Does BranchBooks see my data?
 
 No. There is no BranchBooks server. Your books stay on your device, and on the git host you choose if you
-sync. The app's only other network request is the update check, on `branchbooks.dev` and GitLab.
+sync. The Windows app's only other network request is the update check, on `branchbooks.dev` and GitLab.
 
 ## Can I keep my books private from the git host?
 
@@ -32,7 +32,8 @@ A book budgets in one currency. Accounts in other currencies are kept off budget
 
 ## Is there a phone app?
 
-Not yet. An Android app is planned for after the Windows app is complete. See the [roadmap](roadmap.md).
+Yes, for Android 8.0 and later, with the same features and version as the Windows app. See [Install](install.md#android).
+There is no iPhone app.
 
 ## How do I contact the project?
 

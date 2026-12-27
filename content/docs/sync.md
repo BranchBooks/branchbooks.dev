@@ -11,8 +11,8 @@ control decides who can read it. There is no BranchBooks server or account. To k
 
 In [Settings](settings.md), under **This book**, give the remote's HTTPS address and an access token from
 your git host. The
-token is kept in Windows Credential Manager, never in a file, and is only ever sent to that remote's
-host over HTTPS.
+token is kept in Windows Credential Manager, or on a phone encrypted with a key in the Android Keystore, and is only
+ever sent to that remote's host over HTTPS.
 
 To use a book on a second device, choose **New book**, then clone it from the same address.
 

@@ -22,7 +22,7 @@ toc: false
 </div>
 
 <div class="hx:mb-6 hero-actions">
-{{< hextra/hero-button text="Download for Windows" link="https://gitlab.com/branchbooks/branchbooks/-/releases/permalink/latest" >}}
+{{< hextra/hero-button text="Download for Windows and Android" link="https://gitlab.com/branchbooks/branchbooks/-/releases/permalink/latest" >}}
 {{< hextra/hero-button text="Read the docs" link="docs" style="background: transparent; color: inherit; box-shadow: inset 0 0 0 1px currentColor;" >}}
 </div>
 
@@ -61,4 +61,4 @@ toc: false
   >}}
 {{< /hextra/feature-grid >}}
 
-BranchBooks is growing into a complete personal finance app for Windows: bank imports, reports, investments and more. See the [roadmap](docs/roadmap/).
+BranchBooks is growing into a complete personal finance app for Windows and Android: bank imports, reports, investments and more. See the [roadmap](docs/roadmap/).

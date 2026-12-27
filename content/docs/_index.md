@@ -11,7 +11,8 @@ your own device. Each book is a plain-text ledger in a git repository.
 
 ## What it runs on
 
-Windows, 64-bit. An Android app is planned for after the Windows app is complete.
+Windows 10 and later (64-bit), and Android 8.0 and later. It is one app with one version, and [sync](sync.md) keeps a book
+the same on both.
 
 ## Your first book
 
