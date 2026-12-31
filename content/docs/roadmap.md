@@ -15,6 +15,7 @@ BranchBooks is **beta until 1.0**: the book format can still change before then.
 
 | Version | Theme | What it brings |
 | --- | --- | --- |
+| 0.7.5 | Budget | More kinds of target and skipping a month; hiding and deleting categories, category notes and filters; holding money for next month; a choice for card overspending; renaming and merging payees |
 | 0.8.0 | Foundations | The BBook format, accessibility, and Android's system font size |
 | 0.9.0 | Everyday banking | Payee rules; CSV, OFX and QIF import with a preview; receipts; bulk changes and tags |
 | 0.10.0 | Reports | Custom and saved reports, printing and export, a tax summary |
@@ -23,7 +24,7 @@ BranchBooks is **beta until 1.0**: the book format can still change before then.
 | 0.13.0 | Currencies | Accounts in other currencies on a budget |
 | 0.14.0 | Moving in | Import from other finance apps, regional dates and numbers, help getting started |
 | 0.15.0 | Security | An app lock on the phone, and an outside review of the encrypted books |
-| 0.16.0 | Bank connections | Connect to banks through SimpleFIN |
+| 0.16.0 | Bank connections | Connect to banks through SimpleFIN, approving and matching what comes in |
 
 ## Version 1.0
 
