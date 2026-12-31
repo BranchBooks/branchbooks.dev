@@ -42,7 +42,7 @@ toc: false
   {{< hextra/feature-card
     title="Targets"
     icon="flag"
-    subtitle="Set a monthly amount or a goal with a due date, and BranchBooks works out what each month needs."
+    subtitle="Set a monthly amount or a goal with a due date, see what each month needs, and fill it in one click."
   >}}
   {{< hextra/feature-card
     title="Scenarios on branches"

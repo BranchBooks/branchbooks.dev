@@ -51,8 +51,8 @@ envelope is charged, since your loan payments already funded the escrow.
 and the total interest. Type an amount in **Extra principal each payment** to see how many payments and how much
 interest it saves.
 
-**Budget … a month** sets a monthly target on the loan's category for the payment and escrow, so the
-[targets](targets.md) fund it.
+**Budget … a month** sets a monthly target on the loan's category for the payment and escrow, which
+**Fill targets** then assigns ([targets](targets.md)).
 
 If the scheduled payment would leave a balance when a 0% promo ends, the loan warns you, says what a month clears
 it in time, and estimates the deferred interest it would cost.

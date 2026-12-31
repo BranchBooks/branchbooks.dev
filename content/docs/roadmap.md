@@ -5,8 +5,9 @@ weight: 10
 
 What BranchBooks is growing into: a complete personal finance app for Windows and Android, with your books still
 plain text in git, double entry and envelope budgets. The two are one app: what one gets, the other gets too.
-Everything below is **planned**. The order is the plan; there are no dates. Progress is on
-[GitLab](https://gitlab.com/groups/branchbooks/-/milestones).
+The newest release is **0.7.0, Budget**: [targets](targets.md) say what a category needs and you assign the money,
+and you choose the accounts on Overview. Everything below is **planned**. The order is the plan; there are no dates.
+Progress is on [GitLab](https://gitlab.com/groups/branchbooks/-/milestones).
 
 BranchBooks is **beta until 1.0**: the book format can still change before then.
 
@@ -14,7 +15,6 @@ BranchBooks is **beta until 1.0**: the book format can still change before then.
 
 | Version | Theme | What it brings |
 | --- | --- | --- |
-| 0.7.0 | Budget | Targets that say what a category needs, with you assigning the money; a choice of the accounts on Overview |
 | 0.8.0 | Foundations | The BBook format, accessibility, and Android's system font size |
 | 0.9.0 | Everyday banking | Payee rules; CSV, OFX and QIF import with a preview; receipts; bulk changes and tags |
 | 0.10.0 | Reports | Custom and saved reports, printing and export, a tax summary |
